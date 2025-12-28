@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="animate-fade-in">
+    <h1>Owl AI</h1>
+    <p class="subtitle">Experience the future of intelligent processing. <br>Simple, fast, and beautiful.</p>
+
+    <div class="glass-card animate-fade-in delay-100">
+        <form action="/process" method="POST">
+            <div class="input-group">
+                <input type="text" name="user_input" class="modern-input" placeholder="Enter your prompt here..."
+                    required autocomplete="off">
+            </div>
+            <button type="submit" class="cta-button">Generate Insights</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

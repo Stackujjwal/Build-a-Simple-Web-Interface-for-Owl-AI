@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="animate-fade-in">
+    <h1>Analysis Complete</h1>
+    <p class="subtitle">Here are the insights generated for you.</p>
+
+    <div class="glass-card animate-fade-in delay-100">
+        <div class="result-content">
+            <h3 style="margin-bottom: 1rem; color: var(--accent);">Input:</h3>
+            <p style="margin-bottom: 2rem; color: var(--text-muted);">{{ user_input }}</p>
+
+            <h3 style="margin-bottom: 1rem; color: var(--primary);">Owl AI Response:</h3>
+            <p style="font-size: 1.25rem; line-height: 1.6;">{{ result }}</p>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="/" class="back-link">← Process Another</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
